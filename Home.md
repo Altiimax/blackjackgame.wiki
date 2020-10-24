@@ -2,11 +2,11 @@
 
 Development course - 2TI EPHEC Belgium
 
-# Projet description
+## Projet description
 
 This project's goal is to apply our Python knowledge into an actual usable application based on User Stories and with the help of our Development lessons. 
 
-# Authors
+## Authors
 Group #..
 * **Temmerman François** - [FrancoisT97](https://github.com/FrancoisT97)
 * **Vandenede Kévin** - [Altiimax](https://github.com/Altiimax)
